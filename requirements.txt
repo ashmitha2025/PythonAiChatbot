@@ -1,0 +1,7 @@
+# libraries / packages needed to access/run the project
+fastapi
+uvicorn
+google-genai
+python-dotenv
+jinja2
+

@@ -1,0 +1,6 @@
+# tells git which files and folders should not be tracked
+# the below files wont be tracked by git
+.env
+venv/
+__pycache__/
+*.pyc
